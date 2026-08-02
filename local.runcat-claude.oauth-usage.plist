@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>local.runcat-claude.oauth-usage</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/bin/python3</string>
+        <string>/Users/YOU/.claude/runcat-oauth-usage.py</string>
+    </array>
+    <key>StartInterval</key>
+    <integer>180</integer>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>StandardErrorPath</key>
+    <string>/Users/YOU/Library/Logs/runcat-oauth-usage.log</string>
+    <!--
+    Uncomment to keep this fully read-only (refreshed tokens are then only kept in memory for
+    the run that fetched them, instead of being written back to the Keychain). See README.md.
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>RUNCAT_NO_KEYCHAIN_WRITE</key>
+        <string>1</string>
+    </dict>
+    -->
+</dict>
+</plist>
